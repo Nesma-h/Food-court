@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./icons/fontawesome-free-6.7.2-web/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="./slick-1.8.1/slick-1.8.1/slick/slick.css" />
+    <link rel="stylesheet" type="text/css" href="./slick-1.8.1/slick-1.8.1/slick/slick-theme.css" />
+</head>
+
+<body>
+    <div class="CartMenu">
+        <p>Cart items</p>
+        <p class="Empty">ur cart is Empty</p>
+        <div class="CartMenuBody">
+        </div>   
+        <div>
+            <span>Total</span>
+            <span class="total">$0.00</span>
+        </div>
+        <i class="fa-solid fa-circle-xmark"></i>
+    </div>
+    <div class="shadow"></div>
+    <!--start navbar-->
+    <nav>
+        <div class="nav-contact">
+            <div>
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <div>
+                <span><i class="fa-regular fa-user"></i> login</span>
+                <span><i class="fa-solid fa-pen-to-square"></i> Register now </span>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <div class="quantity-in-cart">0</div>
+            </div>
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="nav-content">
+            <div class="logo">
+                <div class="info">
+                    <img src="./imgs/phone-2.svg" alt="">
+                    <div>
+                        <p>Call Us : (+20) 1885967233</p>
+                        <span>E-mail : example@gmail.com</span>
+                    </div>
+                </div>
+                <div>
+                    <img src="./imgs/logo.svg" alt="">
+                </div>
+                <div class="info info2">
+                    <img src="./imgs/clock.svg" alt="">
+                    <div>
+                        <p>Working Hours :</p>
+                        <span>Sun - Wen ( 3.00pm - 6.00pm )</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menue dis-active-menue">
+                <ul>
+                    <li class="li-active"><a href="#">Home</a></li>
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#services">our services</a></li>
+                    <li><a href="./product.html">products</a></li>
+                    <li><a href="#blog">Blogs</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+    <!-- End of nav bar -->
+
+    <!-- Header -->
+    <header>
+        <div class="info">
+            <div>
+                WElcome to :
+                <img src="./imgs/logo-2.svg" alt="">
+            </div>
+            <h1>The World Best <span>Shoping</span> Website</h1>
+            <span>We Have aLL products You need in Just One Website ... Take a <br>look !</span>
+            <div>
+                <button>Read More</button>
+                <button>Shope Now</button>
+            </div>
+        </div>
+        <div class="photo">
+            <img src="./imgs/straw.png" alt="">
+        </div>
+    </header>
+    <!-- End of Header-->
+
+    <!-- start top products -->
+    <section class="top-products">
+        <div class="title">
+            Top Products
+            <img src="./imgs/download.png" alt="">
+        </div>
+        <div class="food-cards">
+            <div class="card">
+                <div>
+                    <img src="./imgs/plate-2.png" alt="">
+                </div>
+                <div class="details">
+                    <p>Russian salad</p>
+                    <div>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #afaea6;"></i>
+                        <i class="fa-solid fa-star" style="color: #afaea6"></i>
+                    </div>
+                    <span>$ 25.00 <del>$28.00</del></span>
+                </div>
+
+                <button>
+                    <div><i class="fa-solid fa-cart-shopping"></i></div>
+                    <p>Add to cart</p>
+                </button>
+            </div>
+            <div class="card">
+                <div>
+                    <img src="./imgs/plate-2.png" alt="">
+                </div>
+                <div class="details">
+                    <p>Cottage Pie</p>
+                    <div>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #afaea6"></i>
+                    </div>
+                    <span>$ 33.00 <del>$37.00</del></span>
+                </div>
+
+                <button>
+                    <div><i class="fa-solid fa-cart-shopping"></i></div>
+                    <p>Add to cart</p>
+                </button>
+            </div>
+            <div class="card">
+                <div>
+                    <img src="./imgs/plate-3.png" alt="">
+                </div>
+                <div class="details">
+                    <p>Greek Salad</p>
+                    <div>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #afaea6"></i>
+                    </div>
+                    <span>$33.00 <del>$37.00</del></span>
+                </div>
+
+                <button>
+                    <div><i class="fa-solid fa-cart-shopping"></i></div>
+                    <p>Add to cart</p>
+                </button>
+            </div>
+            <div class="card">
+                <div>
+                    <img src="./imgs/plate-3.png" alt="">
+                </div>
+                <div class="details">
+                    <p>Russian salad</p>
+                    <div>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #afaea6;"></i>
+                        <i class="fa-solid fa-star" style="color: #afaea6"></i>
+                    </div>
+                    <span>$ 25.00 <del>$28.00</del></span>
+                </div>
+
+                <button>
+                    <div><i class="fa-solid fa-cart-shopping"></i></div>
+                    <p>Add to cart</p>
+                </button>
+            </div>
+            <div class="card">
+                <div>
+                    <img src="./imgs/plate-2.png" alt="">
+                </div>
+                <div class="details">
+                    <p>Cottage Pie</p>
+                    <div>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #afaea6"></i>
+                    </div>
+                    <span>$ 33.00 <del>$37.00</del></span>
+                </div>
+
+                <button>
+                    <div><i class="fa-solid fa-cart-shopping"></i></div>
+                    <p>Add to cart</p>
+                </button>
+            </div>
+            <div class="card">
+                <div>
+                    <img src="./imgs/plate-3.png" alt="">
+                </div>
+                <div class="details">
+                    <p>Greek Salad</p>
+                    <div>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #afaea6"></i>
+                    </div>
+                    <span>$33.00 <del>$37.00</del></span>
+                </div>
+
+                <button>
+                    <div><i class="fa-solid fa-cart-shopping"></i></div>
+                    <p>Add to cart</p>
+                </button>
+            </div>
+
+        </div>
+        <button class="prev"><i class="fa-solid fa-angle-left"></i></button>
+        <button class="next"><i class="fa-solid fa-angle-right"></i></button>
+
+        <a href="#"><button class="view-more">View More</button></a>
+    </section>
+    <div id="about"></div>
+    <!-- end top products -->
+
+    <!-- start about section -->
+
+    <section class="About">
+        <div class="title">
+            About Fresh Meals
+            <img src="./imgs/download.png" alt="">
+        </div>
+        <div>
+            <img src="./imgs/yogurt.png" alt="">
+            <div class="details">
+                <p>Fresh Meal Is a Long Establishedfact That a Reader Will Be Distracted</p>
+                <span>Countray To Popular Belief . Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet dolor,
+                    quis aspernatur provident non exercitationem! Est a architecto voluptatum rerum, repellat expedita
+                    asperiores numquam, beatae deleniti amet nesciunt laudantium assumenda!</span>
+                <button class="read-more">Read More</button>
+            </div>
+        </div>
+    </section>
+    <!--End about Section-->
+
+    <!-- Start services section -->
+    <div id="services"></div>
+    <section class="service">
+        <div class="title">
+            Our Services
+            <img src="./imgs/download.png" alt="">
+        </div>
+        <div class="services-cards">
+            <div class="card">
+                <div>
+                    <i class="fa-solid fa-truck"></i>
+                </div>
+                <p>Free Home Delivery</p>
+                <span>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure natus omnis expedita.</span>
+                <button class="read-more">Read More</button>
+            </div>
+            <div class="card">
+                <div>
+                    <i class="fa-solid fa-suitcase"></i>
+                </div>
+                <p>30 Days Return</p>
+                <span>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure natus omnis expedita.</span>
+                <button class="read-more">Read More</button>
+            </div>
+            <div class="card">
+                <div>
+                    <i class="fa-solid fa-dollar-sign"></i>
+                </div>
+                <p>Mony Back Guranted</p>
+                <span>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure natus omnis expedita.</span>
+                <button class="read-more">Read More</button>
+            </div>
+        </div>
+    </section>
+    <!-- End services section -->
+
+
+    <!-- DEals of Weaks -->
+    <section class="deals">
+        <div class="title">
+            Big Deals Of The Week
+            <img src="./imgs/download.png" alt="">
+        </div>
+        <div class="deals-cards">
+            <div class="card">
+                <span>02</span>
+                <p>Days</p>
+            </div>
+            <div class="card">
+                <span>24</span>
+                <p>Hours</p>
+            </div>
+            <div class="card">
+                <span>55</span>
+                <p>Minutes</p>
+            </div>
+            <div class="card">
+                <span>58</span>
+                <p>Seconds</p>
+            </div>
+        </div>
+    </section>
+    <!-- End Deals of Weaks -->
+
+    <!-- Blog -->
+    <section class="blog" id="blog">
+        <div class="title">
+            Lastest News From Blog
+            <img src="./imgs/download.png" alt="">
+        </div>
+        <div class="blog-card">
+            <div class="card">
+                <img src="./imgs/donut.jpg" alt="">
+                <div class="details">
+                    <div>
+                        <span>(Dec 15, 2023)</span>
+                        <span>(Posted By <b>Nesma Hesham</b>)</span>
+                        <span>(12 Commentns)</span>
+                    </div>
+                    <p>A cookie cake is a dessert that consists of a large cookie...</p>
+                    <span>Its A long Established fact That a Reader Will Be Distracked By The Readable Content Of The
+                        Page When Looking at its Layout , I Wish U Engoy Reading Nothing</span>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./imgs/coffee.jpg" alt="">
+                <div class="details">
+                    <div>
+                        <span>(Nov 03, 2023)</span>
+                        <span>(Posted By <b>Nesma Hesham</b>)</span>
+                        <span>(7 Commentns)</span>
+                    </div>
+                    <p>Coffee is a beverage prepared from roasted coffee beans...</p>
+                    <span>Its A long Established fact That a Reader Will Be Distracked By The Readable Content Of The
+                        Page When Looking at its Layout , I Wish U Engoy Reading Nothing</span>
+                </div>
+            </div>
+        </div>
+        <button class="view-more">View More</button>
+    </section>
+    <!-- End Blog -->
+
+    <!-- Subscribe -->
+    <div class="subscribe">
+        <div>
+        <img src="./imgs/rasberry.png" alt="">
+        </div>
+        <div class="details">
+            <p>Subscribe To Your NewsLetter</p>
+            <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione animi ad aliquid voluptas
+                consequuntur dolore!</span>
+            <div class="input-subscribe">
+                <input type="email" name="" id="" placeholder="Enter Your E-mail">
+                <button>Subscribe</button>
+
+            </div>
+        </div>
+    </div>
+    <!-- End Subscribe -->
+
+    <!-- Contacts -->
+    <div id="contact"></div>
+    <section class="contact">
+        <div class="details">
+            <div class="title">
+                Contact US
+                <img src="./imgs/download.png" alt="">
+            </div>
+            <div class="cons">
+                <div class="con">
+                    <img src="./imgs/phone-2.svg" alt="">
+                    <div>
+                        <p>Call Us :</p>
+                        <span>(+20) 128 104 1153</span>
+                    </div>
+                </div>
+                <div class="con">
+                    <img src="./imgs/email.svg" alt="">
+                    <div>
+                        <p>E-mail :</p>
+                        <span>nesmaahh1@gmail.com</span>
+                    </div>
+                </div>
+                <div class="con">
+                    <img src="./imgs/clock-2.svg" alt="">
+                    <div>
+                        <p>Working Hours</p>
+                        <span>Sun-Wen (3.00pm - 6.00pm)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29181.514882935084!2d31.126411345651523!3d30.4780781643434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7df573133e705%3A0x703ba888335fe09a!2sSyrian%20Fawaz!5e1!3m2!1sen!2seg!4v1754589721341!5m2!1sen!2seg"></iframe>
+    </section>
+    <!-- End Contacts -->
+
+    <!-- Finaaallllllyyyyyyy footer :))-->
+    <footer>
+        <div class="about-us">
+            <p>About us</p>
+            <span>It was popularised in the 1960 with the release of Latest sheets containing Lorem Ipsum
+                passage.</span>
+            <button>Read More</button>
+        </div>
+        <div class="quick">
+            <p>Quick Links</p>
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Products</a>
+            <a href="#">Blog</a>
+            <a href="#">Services</a>
+            <a href="#">Gallary</a>
+            <a href="#">Cantact Us</a>
+        </div>
+        <div class="follow">
+            <p>Follow us</p>
+            <a href="https://web.facebook.com/nesmaa.heesham"><i class="fa-brands fa-facebook-f"></i>&nbsp;&nbsp;&nbsp;
+                Facebook</a>
+            <a href="https://x.com/_Nesmaa_?t=_VlYASi_4n226O5KE9d6bA&s=09"><i
+                    class="fa-brands fa-x-twitter"></i>&nbsp;&nbsp;&nbsp; Twitter</a>
+            <a
+                href="https://www.linkedin.com/in/nesmaa-heesham?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app "><i
+                    class="fa-brands fa-linkedin-in"></i>&nbsp;&nbsp;&nbsp; Linkedin</a>
+            <a href="https://github.com/Nesma-h"><i class="fa-brands fa-github"></i>&nbsp;&nbsp;&nbsp; GitHub</a>
+        </div>
+        <div class="Footer-Galary">
+            <p>Gallary</p>
+            <div>
+                <img src="./imgs/donut.jpg" alt="">
+                <img src="./imgs/food-table.jpg" alt="">
+                <img src="./imgs/yogurt.png" alt="">
+                <img src="./imgs/rasberry.png" alt="">
+                <img src="./imgs/yogurt.png" alt="">
+                <img src="./imgs/food-table.jpg" alt="">
+            </div>
+        </div>
+    </footer>
+
+    <div class="foot">
+        Copyright © 2025 .All rights reserved by <a href="https://web.facebook.com/nesmaa.heesham">Nesma Hesham</a>
+    </div>
+    <!-- End of Footer -->
+
+    <div class="to-top to-top-remove">
+        <i class="fa-solid fa-up-long"></i>
+    </div>
+    <div class="deleteALert">
+        <div>!</div>
+        <p>Are You sure???</p>
+        <span>Do You Want Delete This Product From Your Cart</span>
+        <div>
+        <button class="Yes">Delete it</button>
+        <button Class="No">Cancel</button>
+        </div>
+    </div>
+
+    <script src="./jquery.js"></script>
+    <script type="text/javascript" src="./slick-1.8.1/slick-1.8.1/slick/slick.min.js"></script>
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
